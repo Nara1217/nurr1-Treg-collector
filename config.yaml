@@ -37,6 +37,28 @@ topics:
   t_cell_signaling: ["TGF-beta induced", "TGF-β induced", "iTreg induction", "TCR stimulation",
                      "anti-CD3", "anti-CD28", "IL-2 signaling", "STAT5", "immunosuppress",
                      "immunomodulat", "T cell receptor signaling", "lymphocyte proliferation"]
+  # ROS/산화환원 축: CQ와 cyclopentenone PG가 Treg 분화를 바꾸는 기전 후보라서 넣었습니다.
+  # 위 T세포 주제군과 달리, 이 그룹만 걸린 비면역 논문(암·대사 등)도 함께 통과합니다.
+  # 보고서에 산화환원 논문만 쌓이면 일반 용어(oxidative stress, redox, antioxidant)부터 빼세요.
+  ros_redox: ["reactive oxygen species", "ROS", "oxidative stress", "oxidative burst",
+              "respiratory burst", "superoxide", "hydrogen peroxide", "H2O2",
+              "mitochondrial ROS", "mitoROS", "NADPH oxidase", "NOX1", "NOX2", "NOX4", "DUOX",
+              "redox", "glutathione", "GSH", "GSSG", "thioredoxin", "peroxiredoxin",
+              "Nrf2", "NFE2L2", "Keap1", "heme oxygenase", "HO-1", "antioxidant",
+              "N-acetylcysteine", "MitoTEMPO", "lipid peroxidation", "4-HNE",
+              "ferroptosis", "GPX4", "SOD1", "SOD2", "catalase", "cysteine oxidation",
+              "protein carbonyl", "electrophilic stress", "Michael acceptor"]
+  # DAMP/위험신호 축: 세포사 유래 신호와 퓨린성 신호가 Treg·Th17 균형에 미치는 영향 쪽입니다.
+  damp_innate: ["DAMP", "damage-associated molecular pattern", "danger signal", "alarmin",
+                "HMGB1", "calreticulin", "extracellular ATP", "ATP release", "purinergic",
+                "P2X7", "P2Y2", "CD39", "ENTPD1", "CD73", "NT5E", "adenosine receptor",
+                "adenosinergic", "A2A receptor", "S100A8", "S100A9", "calprotectin",
+                "IL-33", "IL-1 alpha", "uric acid", "monosodium urate",
+                "mitochondrial DNA", "mtDNA", "cell-free DNA", "cGAS", "STING",
+                "TLR2", "TLR4", "TLR9", "RAGE", "inflammasome", "NLRP3", "pyroptosis",
+                "gasdermin", "immunogenic cell death", "necroptosis", "sterile inflammation",
+                "heat shock protein", "HSP70", "HSP90", "efferocytosis",
+                "apoptotic cell clearance"]
 
 sources:
   pubmed:
