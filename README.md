@@ -3,7 +3,7 @@
 PubMed와 bioRxiv·medRxiv에서 **CQ·AQ·PGA1·PGE1 등 Nurr1(NR4A2) 리간드가 Treg 분화에 미치는 영향**을 다룬 새 논문을 매일 모아, 정해진 JSON 형식으로 쌓아 두는 수집 단계입니다.
 
 - 물질군: 퀴놀린계(chloroquine, amodiaquine, HCQ 등), 프로스타글란딘(PGA1, PGE1, 15d-PGJ2 등), NR4A/Nurr1 계열
-- 주제 태그: Treg, T세포 분화, 안정성(TSDR·CNS2), 자가면역 모델, T세포 신호
+- 주제 태그: Treg, T세포 분화, 안정성(TSDR·CNS2), 자가면역 모델, T세포 신호, ROS·산화환원, DAMP·위험신호
 
 다른 AI 에이전트는 쌓인 데이터를 읽어 다시 분류하고, 그 결과를 같은 레코드의 `classification` 칸에 기록합니다.
 
@@ -35,7 +35,7 @@ python -m collector --start 2026-09-01 --end 2026-09-30
 
 - **수집 조건:** 제목이나 초록에 **물질 키워드 1개 이상 AND 주제 키워드 1개 이상**이 있어야 수집됩니다(`require_topics: true`).
 - **왜 AND인가:** CQ·AQ·PGE1은 말라리아, 오토파지, COVID-19, 혈관질환 쪽 논문이 압도적으로 많습니다. 면역·T세포 맥락을 같이 요구해야 쓸 만한 목록이 나옵니다. `require_topics: false`로 바꾸면 물질만으로도 수집되지만 양이 크게 늘어납니다.
-- **`topics`에 일반 용어를 넣지 마세요.** autophagy, lysosome, NF-kB, methylation 같은 단어를 주제에 넣으면 비면역 논문이 대량으로 통과합니다. T세포·Treg 맥락에서만 쓰이는 용어로 유지하세요.
+- **`topics`에 일반 용어를 넣지 마세요.** autophagy, lysosome, NF-kB, methylation 같은 단어를 주제에 넣으면 비면역 논문이 대량으로 통과합니다. T세포·Treg 맥락에서만 쓰이는 용어로 유지하세요. 예외는 ros_redox·damp_innate 두 그룹입니다. 기전 축을 같이 보려고 일부러 넓게 둔 것이라, 이 그룹만 걸린 비면역 논문도 통과합니다. 양이 많으면 oxidative stress·redox·antioxidant 같은 일반 용어부터 빼세요.
 - **소문자 키워드:** 대소문자를 무시하고, 뒤에 글자가 붙어도 매칭합니다. 예: `autoimmun` → autoimmunity
 - **약어:** 띄어쓰기 없는 대문자 약어는 대소문자를 구분합니다. 예: `CQ`·`AQ`는 acquired, acquisition 같은 단어에 걸리지 않습니다.
 - **공백과 하이픈:** 같은 것으로 봅니다. 예: Th 17 = Th-17
