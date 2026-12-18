@@ -48,6 +48,7 @@
 "doi:10.1126/sciadv.adw8641": "papers/2026-12-12.jsonl",
 "doi:10.1136/bcr-2026-278049": "papers/2026-12-12.jsonl",
 "doi:10.1136/bmjno-2026-001583": "papers/2026-11-19.jsonl",
+"doi:10.1155/crgm/1719032": "papers/2026-12-18.jsonl",
 "doi:10.1155/crrh/9965425": "papers/2026-11-21.jsonl",
 "doi:10.1155/jimr/1230210": "papers/2026-12-15.jsonl",
 "doi:10.1177/09612033261505701": "papers/2026-11-03.jsonl",
@@ -102,5 +103,7 @@
 "doi:10.7759/cureus.119007": "papers/2026-12-03.jsonl",
 "doi:10.7759/cureus.119367": "papers/2026-11-11.jsonl",
 "pmid:42981524": "papers/2026-11-05.jsonl",
-"pmid:43115611": "papers/2026-12-02.jsonl"
+"pmid:43115611": "papers/2026-12-02.jsonl",
+"pmid:43200728": "papers/2026-12-18.jsonl",
+"pmid:43200754": "papers/2026-12-18.jsonl"
 }
