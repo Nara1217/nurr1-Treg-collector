@@ -1,0 +1,25 @@
+{
+  "started_at": "2026-12-26T01:44:49+00:00",
+  "start": "2026-12-24",
+  "end": "2026-12-26",
+  "sources": {
+    "pubmed": {
+      "fetched": 11,
+      "matched": 4,
+      "new": 2
+    },
+    "biorxiv": {
+      "fetched": 50,
+      "matched": 0,
+      "new": 0
+    },
+    "medrxiv": {
+      "fetched": 10,
+      "matched": 0,
+      "new": 0
+    }
+  },
+  "saved": 2,
+  "errors": [],
+  "finished_at": "2026-12-26T01:44:55+00:00"
+}
